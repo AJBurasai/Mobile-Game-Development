@@ -35,17 +35,17 @@ public class SaveManager : MonoBehaviour
 
     // --- mobile auto-save triggers ---
 
-    void OnApplicationPause(bool paused)    
+    void OnApplicationPause(bool paused)
     {
         if (paused) Save();
     }
 
-    void OnApplicationFocus(bool hasFocus)      
+    void OnApplicationFocus(bool hasFocus)
     {
         if (!hasFocus) Save();
     }
 
-    void OnApplicationQuit()                    
+    void OnApplicationQuit()
     {
         Save();
     }
@@ -63,14 +63,10 @@ public class SaveManager : MonoBehaviour
         data.totalCauldronTaps = clickerController.gameData.totalCauldronTaps;
         data.totalPotionsMade = clickerController.gameData.totalPotionsMade;
 
-        data.clickUpgradeBaseCost = upgradesManager.clickUpgradeBaseCost;
-        data.orbUpgradeBaseCost = upgradesManager.orbUpgradeBaseCost;
-        data.orbUpgradeCostMult = upgradesManager.orbUpgradeCostMult;
-        data.clickUpgradeCostMult = upgradesManager.clickUpgradeCostMult;
         return data;
     }
 
-    private void ApplyData(SaveData data)    
+    private void ApplyData(SaveData data)
     {
         clickerController.gameData.potions = data.potions;
         clickerController.gameData.clickUpgradeLevel = data.clickUpgradeLevel;
@@ -78,11 +74,6 @@ public class SaveManager : MonoBehaviour
         clickerController.gameData.totalUpgradesPurchased = data.totalUpgradesPurchased;
         clickerController.gameData.totalCauldronTaps = data.totalCauldronTaps;
         clickerController.gameData.totalPotionsMade = data.totalPotionsMade;
-
-        upgradesManager.clickUpgradeBaseCost = data.clickUpgradeBaseCost;
-        upgradesManager.orbUpgradeBaseCost = data.orbUpgradeBaseCost;
-        upgradesManager.clickUpgradeCostMult = data.clickUpgradeCostMult;
-        upgradesManager.orbUpgradeCostMult = data.orbUpgradeCostMult;
 
         upgradesManager.UpdateUpgradeUI();
         clickerController.UpdateUI();
@@ -141,5 +132,10 @@ public class SaveManager : MonoBehaviour
     {
         if (File.Exists(SavePath)) File.Delete(SavePath);
         if (File.Exists(BackupPath)) File.Delete(BackupPath);
+        if (File.Exists(TempPath)) File.Delete(TempPath);
+
+        ApplyData(new SaveData());      // reset the live game to a fresh state, otherwise autosave rewrites the old values
+        timer = 0f;
+        Debug.Log("Save deleted and game reset");
     }
 }

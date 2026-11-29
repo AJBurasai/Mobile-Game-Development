@@ -2471,7 +2471,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &767794154
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7492,8 +7492,8 @@ MonoBehaviour:
   clickerController: {fileID: 2110584033}
   clickUpgradeBaseCost: 20
   clickUpgradeCostMult: 1.5
-  orbUpgradeBaseCost: 0
-  orbUpgradeCostMult: 0
+  orbUpgradeBaseCost: 100
+  orbUpgradeCostMult: 1.4
   clickUpgrade: {fileID: 2110584038}
   orbUpgrade: {fileID: 2110584038}
 --- !u!114 &2110584040
