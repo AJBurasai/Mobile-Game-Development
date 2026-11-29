@@ -52,4 +52,10 @@ public class ClickerController : MonoBehaviour
     {
         return gameData.orbUpgradeLevel;
     }
+
+    public void UpdateUI()
+    {
+        potionsText.text = Mathf.FloorToInt((float)gameData.potions) + " potions";
+        potionsPerSecText.text = PotionsPerSecond() + " potions/sec";
+    }
 }
