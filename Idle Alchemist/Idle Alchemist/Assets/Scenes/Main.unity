@@ -262,6 +262,7 @@ GameObject:
   m_Component:
   - component: {fileID: 83085000}
   - component: {fileID: 83085001}
+  - component: {fileID: 83085002}
   m_Layer: 0
   m_Name: Background placeholder
   m_TagString: Untagged
@@ -278,7 +279,7 @@ Transform:
   m_GameObject: {fileID: 83084999}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -324.87506, y: -25.709538, z: -21035.076}
+  m_LocalPosition: {x: -96, y: 63, z: -21035.076}
   m_LocalScale: {x: 370.84824, y: 491.98322, z: 486.48593}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -343,6 +344,21 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &83085002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 83084999}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89c495f8c361e954a84c1343c7c758f0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BackgroundMovement
+  moveDistance: 600
+  moveDuration: 20
+  pauseDuration: 5
 --- !u!1 &94930077
 GameObject:
   m_ObjectHideFlags: 0
