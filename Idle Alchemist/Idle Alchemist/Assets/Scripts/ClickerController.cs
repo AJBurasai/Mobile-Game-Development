@@ -7,7 +7,8 @@ public class ClickerController : MonoBehaviour
     /* This Script handles basic functionality for the clicker button and its interactions */
 
     public UpgradesManager upgradesManager;
-    public GameData gameData; 
+    public GameData gameData;
+    public HeatManager heatManager;
 
     public TextMeshProUGUI potionsText;
     public TextMeshProUGUI potionsPerSecText;
@@ -40,6 +41,7 @@ public class ClickerController : MonoBehaviour
         gameData.potions += strength;
         gameData.totalCauldronTaps++;
         gameData.totalPotionsMade += strength;
+        heatManager.AddHeat();
     }
 
     public double ClickStrength()       // return value used for potions per click

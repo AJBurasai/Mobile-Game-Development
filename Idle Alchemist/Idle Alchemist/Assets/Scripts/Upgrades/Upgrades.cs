@@ -17,4 +17,9 @@ public class Upgrades : MonoBehaviour
     public TMP_Text orbUpgradeLevelText;
     public TMP_Text orbUpgradeNameText;
     public TMP_Text orbUpgradeCostText;
+
+    [Header("Ice spell")]
+    public TMP_Text iceSpellOwnedText;
+    public TMP_Text iceSpellNameText;
+    public TMP_Text iceSpellCostText;
 }
