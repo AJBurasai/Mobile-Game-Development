@@ -20,6 +20,7 @@ namespace CMP5402.Week3
         private void Awake()
         {
             panel = GetComponent<RectTransform>();
+            UnityEngine.Rendering.DebugManager.instance.enableRuntimeUI = false;
         }
 
         private void OnEnable()

@@ -11,27 +11,18 @@ public class UpgradesManager : MonoBehaviour
 
     public ClickerController clickerController;
 
-    public double clickUpgradeBaseCost;     // base cost for click upgrade
-    public double clickUpgradeCostMult;      // cost multiplyer for click upgrade
-    public double orbUpgradeBaseCost;
-    public double orbUpgradeCostMult;
+    public double clickUpgradeBaseCost = 20;     // base cost for click upgrade
+    public double clickUpgradeCostMult = 1.5;      // cost multiplyer for click upgrade
+    public double orbUpgradeBaseCost = 100;
+    public double orbUpgradeCostMult = 1.4;
 
     [Header("Upgrades")]
     public Upgrades clickUpgrade;
     public Upgrades orbUpgrade;
 
-    void Start()        // when implementing save feature, take this out as it will reset progress for upgrades
-    {
-        StartUpgradeManager();
-    }
-
-    public void StartUpgradeManager()           // runs on game start, sets default values, make sure these get saved 
-    {
-        clickUpgradeBaseCost = 20;
-        clickUpgradeCostMult = 1.5;
-        orbUpgradeBaseCost = 100;
-        orbUpgradeCostMult = 1.4;
-        UpdateClickUpgradeUI();
+    void Awake()
+    { 
+        UpdateUpgradeUI();
     }
 
     private double GetLevel(UpgradeType type)      // lookup functions to figure out which upgrade level to increase
@@ -83,7 +74,7 @@ public class UpgradesManager : MonoBehaviour
             Haptics.Impact(Haptics.Style.Medium);
         }
 
-        UpdateClickUpgradeUI();     // update ui when something is bought
+        UpdateUpgradeUI();     // update ui when something is bought
     }
 
     public void BuyUpgradeButton(int typeIndex)
@@ -91,7 +82,7 @@ public class UpgradesManager : MonoBehaviour
         BuyUpgrade((UpgradeType)typeIndex);
     }
 
-    public void UpdateClickUpgradeUI()      // update appropriate ui elements when called
+    public void UpdateUpgradeUI()      // update appropriate ui elements when called
     {
         clickUpgrade.clickUpgradeLevelText.text = "Level: " + clickerController.gameData.clickUpgradeLevel.ToString();
         clickUpgrade.clickUpgradeNameText.text = "+1 Potions per tap";

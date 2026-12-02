@@ -40,7 +40,6 @@ public class ClickerController : MonoBehaviour
         gameData.potions += strength;
         gameData.totalCauldronTaps++;
         gameData.totalPotionsMade += strength;
-        ProgressStore.Instance.Tracker.OnEnemyDefeated();
     }
 
     public double ClickStrength()       // return value used for potions per click
@@ -51,5 +50,11 @@ public class ClickerController : MonoBehaviour
     public double PotionsPerSecond()        // return value used for potions per second
     {
         return gameData.orbUpgradeLevel;
+    }
+
+    public void UpdateUI()
+    {
+        potionsText.text = Mathf.FloorToInt((float)gameData.potions) + " potions";
+        potionsPerSecText.text = PotionsPerSecond() + " potions/sec";
     }
 }
