@@ -62,6 +62,9 @@ public class SaveManager : MonoBehaviour
         data.totalUpgradesPurchased = clickerController.gameData.totalUpgradesPurchased;
         data.totalCauldronTaps = clickerController.gameData.totalCauldronTaps;
         data.totalPotionsMade = clickerController.gameData.totalPotionsMade;
+        data.totalTimesOverheated = clickerController.gameData.totalTimesOverheated;
+        data.iceSpellUpgradeLevel = clickerController.gameData.iceSpellUpgradeLevel;
+        data.heat = clickerController.heatManager.heat;
 
         return data;
     }
@@ -74,6 +77,9 @@ public class SaveManager : MonoBehaviour
         clickerController.gameData.totalUpgradesPurchased = data.totalUpgradesPurchased;
         clickerController.gameData.totalCauldronTaps = data.totalCauldronTaps;
         clickerController.gameData.totalPotionsMade = data.totalPotionsMade;
+        clickerController.gameData.totalTimesOverheated = data.totalTimesOverheated;
+        clickerController.heatManager.heat = data.heat;
+        clickerController.gameData.iceSpellUpgradeLevel = data.iceSpellUpgradeLevel;
 
         upgradesManager.UpdateUpgradeUI();
         clickerController.UpdateUI();
@@ -82,7 +88,7 @@ public class SaveManager : MonoBehaviour
     public void Save()
     {
         if (!loaded) return;
-        if (Time.realtimeSinceStartup - lastSaveTime < 0.5f) return;    // pause + focus fire together, only save once
+        if (Time.realtimeSinceStartup - lastSaveTime < 0.5f) return;    // only save once
         lastSaveTime = Time.realtimeSinceStartup;
 
         try
@@ -106,10 +112,11 @@ public class SaveManager : MonoBehaviour
     public void Load()
     {
         SaveData data = ReadFile(SavePath) ?? ReadFile(BackupPath);     // fall back to the backup if the main file is bad
+        clickerController.heatManager.RefreshOnLoad();      // workaround for manually adjusting heat value on load
 
         if (data != null)
             ApplyData(data);
-        // else: no save found, this is a new game
+        // else: no save found = new game
 
         loaded = true;
     }

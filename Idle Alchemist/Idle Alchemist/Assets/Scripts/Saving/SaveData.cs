@@ -15,4 +15,7 @@ public class SaveData
     public int totalUpgradesPurchased;
     public double totalPotionsMade;
     public double totalCauldronTaps;
+    public double iceSpellUpgradeLevel;
+    public double totalTimesOverheated;
+    public float heat;
 }

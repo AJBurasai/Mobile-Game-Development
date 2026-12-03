@@ -8,14 +8,15 @@ public class GameData : MonoBehaviour
 
     [Header("Potions and upgrade levels")]
     public double potions;
-    public double clickUpgradeLevel;        // current level for click upgrade, increases cost per level
+    public double clickUpgradeLevel;        // current level for upgrades, increases cost per level
     public double orbUpgradeLevel;
+    public double iceSpellUpgradeLevel;
 
     [Header("Stats")]
     public int totalUpgradesPurchased;
     public double totalPotionsMade;
     public double totalCauldronTaps;
-    
+    public double totalTimesOverheated;
 
     public GameData()
     {
@@ -25,5 +26,7 @@ public class GameData : MonoBehaviour
         totalPotionsMade = 0;
         totalCauldronTaps = 0;
         orbUpgradeLevel = 0;
+        iceSpellUpgradeLevel = 0;
+        totalTimesOverheated = 0;
     }
 }
