@@ -62,6 +62,8 @@ public class SaveManager : MonoBehaviour
         data.totalUpgradesPurchased = clickerController.gameData.totalUpgradesPurchased;
         data.totalCauldronTaps = clickerController.gameData.totalCauldronTaps;
         data.totalPotionsMade = clickerController.gameData.totalPotionsMade;
+        data.totalTimesOverheated = clickerController.gameData.totalTimesOverheated;
+        data.heat = clickerController.heatManager.currentHeatToSave;
 
         return data;
     }
@@ -74,6 +76,8 @@ public class SaveManager : MonoBehaviour
         clickerController.gameData.totalUpgradesPurchased = data.totalUpgradesPurchased;
         clickerController.gameData.totalCauldronTaps = data.totalCauldronTaps;
         clickerController.gameData.totalPotionsMade = data.totalPotionsMade;
+        clickerController.gameData.totalTimesOverheated = data.totalTimesOverheated;
+        clickerController.heatManager.currentHeatToSave = data.heat;
 
         upgradesManager.UpdateUpgradeUI();
         clickerController.UpdateUI();
@@ -82,7 +86,7 @@ public class SaveManager : MonoBehaviour
     public void Save()
     {
         if (!loaded) return;
-        if (Time.realtimeSinceStartup - lastSaveTime < 0.5f) return;    // pause + focus fire together, only save once
+        if (Time.realtimeSinceStartup - lastSaveTime < 0.5f) return;    // only save once
         lastSaveTime = Time.realtimeSinceStartup;
 
         try

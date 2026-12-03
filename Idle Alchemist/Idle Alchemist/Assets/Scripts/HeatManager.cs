@@ -23,30 +23,34 @@ public class HeatManager : MonoBehaviour
     public Image heatFill;                      // the Fill image inside the slider
     public Color normalColor = new Color(1f, 0.6f, 0.1f);
     public Color overheatColor = Color.red;
+    public TextMeshProUGUI potionText;
+    public GameObject overheatedText;
 
     private bool wasOverheated;
     private float heat;
 
     public bool IsOverheated => heat >= overheatThreshold;
-    public float Heat => heat;      // for flame controller
+    public float Heat => heat;      // for flame controller and save data
+    public float currentHeatToSave;     // value that can be read from save manager to track heat across saves (prevents save scumming to reset heat)
 
     void Update()
     {
         heat = Mathf.Max(0f, heat - decayPerSecond * Time.deltaTime);       // decay over time
+        currentHeatToSave = heat;               // quick workaround for saving
 
-        if (IsOverheated)               // penalty: potions decay while overheated
+        if (IsOverheated)               // potions decay while overheated
         {
             double loss = clickerController.gameData.potions * potionDecayPerSecond * Time.deltaTime;
             clickerController.gameData.potions = System.Math.Max(0, clickerController.gameData.potions - loss);
         }
 
-        if (IsOverheated && !wasOverheated)
+        if (IsOverheated && !wasOverheated)     // haptics and stats counter only fires once 
         {
             Haptics.Impact(Haptics.Style.Heavy);
             clickerController.gameData.totalTimesOverheated++;
         }
         wasOverheated = IsOverheated;
-        RefreshMeter();
+        RefreshMeter();         // refresh ui
     }
 
     public void AddHeat()
@@ -68,5 +72,7 @@ public class HeatManager : MonoBehaviour
     {
         heatSlider.value = heat;
         heatFill.color = IsOverheated ? overheatColor : normalColor;
+        potionText.color = IsOverheated ? Color.red : Color.white;
+        overheatedText.SetActive(IsOverheated);
     }
 }

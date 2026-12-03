@@ -121,7 +121,7 @@ public class UpgradesManager : MonoBehaviour
         orbUpgrade.orbUpgradeCostText.text = "Cost: " + Cost(UpgradeType.Orb) + " potions";
 
         iceSpell.iceSpellOwnedText.text = "Number used: " + clickerController.gameData.iceSpellUpgradeLevel.ToString();
-        iceSpell.iceSpellNameText.text = "Decreases heat level by 40% upon use";
+        iceSpell.iceSpellNameText.text = "Decreases heat level by 40%";
         iceSpell.iceSpellCostText.text = "Cost: " + Cost(UpgradeType.Ice) + " potions";
     }
 }

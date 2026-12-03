@@ -17,4 +17,5 @@ public class SaveData
     public double totalCauldronTaps;
     public double iceSpellUpgradeLevel;
     public double totalTimesOverheated;
+    public float heat;
 }
