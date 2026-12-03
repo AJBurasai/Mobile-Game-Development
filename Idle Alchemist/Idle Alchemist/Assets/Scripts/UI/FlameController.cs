@@ -3,7 +3,7 @@ using UnityEngine.Rendering.Universal;
 
 public class FlameController : MonoBehaviour
 {
-    /* this script handles the scaling, animation and lights on the flame under the cauldron based on the heat level */
+    /* this script handles the scaling, animation and lights on the flame under the cauldron based on the heat level, AI helped */
 
     public HeatManager heatManager;
     public Light2D flameLight;
@@ -22,8 +22,8 @@ public class FlameController : MonoBehaviour
     public float flickerSpeed = 6f;
 
     [Header("Light")]
-    public float minIntensity = 0.5f;
-    public float maxIntensity = 2.5f;
+    public float minIntensity = 0f;
+    public float maxIntensity = 50f;
     public float minLightRadius = 2f;
     public float maxLightRadius = 4f;
 
@@ -40,13 +40,12 @@ public class FlameController : MonoBehaviour
     {
         startPos = transform.localPosition;
         startScale = transform.localScale;
-
     }
 
     void Update()
     {
         float t = 1f - Mathf.Exp(-smoothing * Time.deltaTime);      // ease towards the real heat value so the flame grows smoothly
-        smoothedHeat = Mathf.Lerp(smoothedHeat, heatManager.Heat, t);
+        smoothedHeat = Mathf.Lerp(smoothedHeat, heatManager.heat, t);
 
         float n1 = Noise(swaySpeed, 0f);
         float n2 = Noise(swaySpeed, 10f);

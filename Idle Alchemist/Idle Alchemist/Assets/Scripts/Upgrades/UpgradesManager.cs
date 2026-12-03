@@ -15,7 +15,7 @@ public class UpgradesManager : MonoBehaviour
     public double clickUpgradeCostMult = 1.5;      // cost multiplyer for click upgrade
     public double orbUpgradeBaseCost = 100;
     public double orbUpgradeCostMult = 1.4;
-    public double iceSpellBaseCost = 50;
+    public double iceSpellBaseCost = 30;
     public double iceSpellCostMult = 1.1;
 
     [Header("Upgrades")]
@@ -121,7 +121,7 @@ public class UpgradesManager : MonoBehaviour
         orbUpgrade.orbUpgradeCostText.text = "Cost: " + Cost(UpgradeType.Orb) + " potions";
 
         iceSpell.iceSpellOwnedText.text = "Number used: " + clickerController.gameData.iceSpellUpgradeLevel.ToString();
-        iceSpell.iceSpellNameText.text = "Decreases heat level by 40%";
+        iceSpell.iceSpellNameText.text = "Decreases heat level by 50%";
         iceSpell.iceSpellCostText.text = "Cost: " + Cost(UpgradeType.Ice) + " potions";
     }
 }

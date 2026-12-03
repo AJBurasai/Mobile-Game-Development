@@ -12,44 +12,56 @@ public class HeatManager : MonoBehaviour
     [Header("Heat")]
     public float heatPerTap = 0.03f;            // heat added per tap (heat runs 0 to 1)
     public float decayPerSecond = 0.05f;        // heat lost per second on its own
-    public float overheatThreshold = 0.8f;      // penalty starts at or above this percent 
-    public float coolantReduction = 0.4f;       // heat removed by one coolant
+    public float overheatThreshold = 0.75f;      // penalty starts at or above this percent 
+    public float goodTempThreshold = 0.25f;
+    public float coolantReduction = 0.5f;       // heat removed by one coolant
 
     [Header("Penalty")]
     public float potionDecayPerSecond = 0.02f;  // fraction of potions lost per second while overheated
 
+    [Header("Bonus")]
+    public float potionBonusPerSecond = 1f;     // bonus potions made per second while at good temp
+
     [Header("UI")]
     public Slider heatSlider;
     public Image heatFill;                      // the Fill image inside the slider
-    public Color normalColor = new Color(1f, 0.6f, 0.1f);
+    public Color normalColor = Color.orange;
     public Color overheatColor = Color.red;
+    public Color tooCoolColor = Color.lightYellow;
     public TextMeshProUGUI potionText;
     public GameObject overheatedText;
+    public TextMeshProUGUI perSecondText;
 
     private bool wasOverheated;
-    private float heat;
+    private bool wasGoodTemp;
 
-    public bool IsOverheated => heat >= overheatThreshold;
-    public float Heat => heat;      // for flame controller and save data
-    public float currentHeatToSave;     // value that can be read from save manager to track heat across saves (prevents save scumming to reset heat)
+    public float heat;
+    public bool isOverheated => heat >= overheatThreshold;
+    public bool isGoodTemp => heat >= goodTempThreshold;
 
     void Update()
     {
         heat = Mathf.Max(0f, heat - decayPerSecond * Time.deltaTime);       // decay over time
-        currentHeatToSave = heat;               // quick workaround for saving
 
-        if (IsOverheated)               // potions decay while overheated
+        if (isOverheated)               // potions decay while overheated
         {
             double loss = clickerController.gameData.potions * potionDecayPerSecond * Time.deltaTime;
             clickerController.gameData.potions = System.Math.Max(0, clickerController.gameData.potions - loss);
         }
 
-        if (IsOverheated && !wasOverheated)     // haptics and stats counter only fires once 
+        if (isOverheated && !wasOverheated)     // haptics and stats counter only fires once 
         {
             Haptics.Impact(Haptics.Style.Heavy);
             clickerController.gameData.totalTimesOverheated++;
         }
-        wasOverheated = IsOverheated;
+
+        if (isGoodTemp && !wasGoodTemp)
+        {
+            Haptics.Impact(Haptics.Style.Light);
+        }
+
+        wasOverheated = isOverheated;
+        wasGoodTemp = isGoodTemp;
         RefreshMeter();         // refresh ui
     }
 
@@ -68,11 +80,27 @@ public class HeatManager : MonoBehaviour
         RefreshMeter();
     }
 
+    public void RefreshOnLoad()
+    {
+        RefreshMeter();
+    }
     void RefreshMeter()
     {
         heatSlider.value = heat;
-        heatFill.color = IsOverheated ? overheatColor : normalColor;
-        potionText.color = IsOverheated ? Color.red : Color.white;
-        overheatedText.SetActive(IsOverheated);
+
+        if (isGoodTemp)
+        {
+            heatFill.color = isOverheated ? overheatColor : normalColor;
+        }
+        else heatFill.color = tooCoolColor;
+
+        potionText.color = isOverheated ? Color.red : Color.white;
+
+        if (!isOverheated)
+        {
+            perSecondText.color = isGoodTemp ? Color.green : Color.white;
+        }
+        else perSecondText.color = Color.white;
+            overheatedText.SetActive(isOverheated);
     }
 }

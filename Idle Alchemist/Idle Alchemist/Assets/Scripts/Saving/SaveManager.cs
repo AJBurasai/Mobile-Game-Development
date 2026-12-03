@@ -63,7 +63,8 @@ public class SaveManager : MonoBehaviour
         data.totalCauldronTaps = clickerController.gameData.totalCauldronTaps;
         data.totalPotionsMade = clickerController.gameData.totalPotionsMade;
         data.totalTimesOverheated = clickerController.gameData.totalTimesOverheated;
-        data.heat = clickerController.heatManager.currentHeatToSave;
+        data.iceSpellUpgradeLevel = clickerController.gameData.iceSpellUpgradeLevel;
+        data.heat = clickerController.heatManager.heat;
 
         return data;
     }
@@ -77,7 +78,8 @@ public class SaveManager : MonoBehaviour
         clickerController.gameData.totalCauldronTaps = data.totalCauldronTaps;
         clickerController.gameData.totalPotionsMade = data.totalPotionsMade;
         clickerController.gameData.totalTimesOverheated = data.totalTimesOverheated;
-        clickerController.heatManager.currentHeatToSave = data.heat;
+        clickerController.heatManager.heat = data.heat;
+        clickerController.gameData.iceSpellUpgradeLevel = data.iceSpellUpgradeLevel;
 
         upgradesManager.UpdateUpgradeUI();
         clickerController.UpdateUI();
@@ -110,10 +112,11 @@ public class SaveManager : MonoBehaviour
     public void Load()
     {
         SaveData data = ReadFile(SavePath) ?? ReadFile(BackupPath);     // fall back to the backup if the main file is bad
+        clickerController.heatManager.RefreshOnLoad();      // workaround for manually adjusting heat value on load
 
         if (data != null)
             ApplyData(data);
-        // else: no save found, this is a new game
+        // else: no save found = new game
 
         loaded = true;
     }

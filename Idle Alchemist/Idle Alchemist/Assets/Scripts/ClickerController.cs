@@ -14,6 +14,7 @@ public class ClickerController : MonoBehaviour
     public TextMeshProUGUI potionsPerSecText;
 
     private float tickTimer = 0f;       // accumulates real time between auto-generation ticks
+    private float heatThreshold = 0.95f; // if heat level gets to this value, prevent clicking to gain potions
 
     public void Update()        // update ui on every frame
     {
@@ -37,11 +38,14 @@ public class ClickerController : MonoBehaviour
 
     public void BrewPotion()        // make potion when cauldron clicked based on upgrade strength
     {
-        double strength = ClickStrength();
-        gameData.potions += strength;
-        gameData.totalCauldronTaps++;
-        gameData.totalPotionsMade += strength;
-        heatManager.AddHeat();
+        if (heatManager.heat < heatThreshold)
+        {
+            double strength = ClickStrength();
+            gameData.potions += strength;
+            gameData.totalCauldronTaps++;
+            gameData.totalPotionsMade += strength;
+            heatManager.AddHeat();
+        }
     }
 
     public double ClickStrength()       // return value used for potions per click
@@ -51,7 +55,13 @@ public class ClickerController : MonoBehaviour
 
     public double PotionsPerSecond()        // return value used for potions per second
     {
-        return gameData.orbUpgradeLevel;
+        if (heatManager.isGoodTemp && !heatManager.isOverheated) 
+        {
+            return (gameData.orbUpgradeLevel + heatManager.potionBonusPerSecond);
+        }
+
+        else return gameData.orbUpgradeLevel;
+
     }
 
     public void UpdateUI()
