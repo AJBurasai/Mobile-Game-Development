@@ -9786,8 +9786,8 @@ MonoBehaviour:
   maxIntensity: 13
   minLightRadius: 2
   maxLightRadius: 4
-  coolColor: {r: 1, g: 0.6, b: 0.2, a: 1}
-  hotColor: {r: 1, g: 0.9, b: 0.6, a: 1}
+  coolColor: {r: 1, g: 0.41627356, b: 0.11792451, a: 1}
+  hotColor: {r: 1, g: 0.76523143, b: 0.23113209, a: 1}
 --- !u!114 &2040235884
 MonoBehaviour:
   m_ObjectHideFlags: 0
