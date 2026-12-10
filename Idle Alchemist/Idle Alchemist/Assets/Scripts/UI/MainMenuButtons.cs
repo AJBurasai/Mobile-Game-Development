@@ -55,9 +55,9 @@ public class MainMenuButtons : MonoBehaviour
 
     public void UpdateStatsPanel()
     {
-        statsText.text = "Total potions brewed: " + gameData.totalPotionsMade.ToString() 
-            + "\nTotal cauldron taps: " + gameData.totalCauldronTaps.ToString() 
-            + "\nTotal upgrades purchased: " + gameData.totalUpgradesPurchased.ToString() 
-            + "\nTotal times overheated: " + gameData.totalTimesOverheated.ToString();
+        statsText.text = "- Total potions brewed: " + gameData.totalPotionsMade.ToString() 
+            + "\n- Total cauldron taps: " + gameData.totalCauldronTaps.ToString() 
+            + "\n- Total upgrades purchased: " + gameData.totalUpgradesPurchased.ToString() 
+            + "\n- Total times overheated: " + gameData.totalTimesOverheated.ToString();
     }
 }

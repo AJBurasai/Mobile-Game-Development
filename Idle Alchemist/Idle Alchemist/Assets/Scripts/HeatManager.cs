@@ -25,9 +25,9 @@ public class HeatManager : MonoBehaviour
     [Header("UI")]
     public Slider heatSlider;
     public Image heatFill;                      // the Fill image inside the slider
-    public Color normalColor = Color.orange;
-    public Color overheatColor = Color.red;
-    public Color tooCoolColor = Color.lightYellow;
+    public Color normalColour = Color.orange;
+    public Color overheatColour = Color.red;
+    public Color tooCoolColour = Color.lightYellow;
     public TextMeshProUGUI potionText;
     public GameObject overheatedText;
     public TextMeshProUGUI perSecondText;
@@ -90,9 +90,9 @@ public class HeatManager : MonoBehaviour
 
         if (isGoodTemp)
         {
-            heatFill.color = isOverheated ? overheatColor : normalColor;
+            heatFill.color = isOverheated ? overheatColour : normalColour;
         }
-        else heatFill.color = tooCoolColor;
+        else heatFill.color = tooCoolColour;
 
         potionText.color = isOverheated ? Color.red : Color.white;
 
