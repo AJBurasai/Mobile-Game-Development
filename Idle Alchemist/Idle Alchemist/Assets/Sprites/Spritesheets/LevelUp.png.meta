@@ -1,0 +1,1516 @@
+fileFormatVersion: 2
+guid: 9dece1d08383e14439ce96708d177fea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -130070610015097871
+    second: LevelUp_0
+  - first:
+      213: -975481374496352078
+    second: LevelUp_1
+  - first:
+      213: 7364771937515815594
+    second: LevelUp_2
+  - first:
+      213: 1770990905405761494
+    second: LevelUp_3
+  - first:
+      213: -1693646503101961379
+    second: LevelUp_4
+  - first:
+      213: 2117501390941855375
+    second: LevelUp_5
+  - first:
+      213: -964226060109253665
+    second: LevelUp_6
+  - first:
+      213: -9044343081488100490
+    second: LevelUp_7
+  - first:
+      213: 864439911889429947
+    second: LevelUp_8
+  - first:
+      213: 5181088664413383818
+    second: LevelUp_9
+  - first:
+      213: 2807472969454472569
+    second: LevelUp_10
+  - first:
+      213: 3132943051813792315
+    second: LevelUp_11
+  - first:
+      213: -9184626151725161615
+    second: LevelUp_12
+  - first:
+      213: 434830202841302553
+    second: LevelUp_13
+  - first:
+      213: -3702303940710818253
+    second: LevelUp_14
+  - first:
+      213: 1126471983514169930
+    second: LevelUp_15
+  - first:
+      213: 2578771458129416074
+    second: LevelUp_16
+  - first:
+      213: 8919502524256516023
+    second: LevelUp_17
+  - first:
+      213: 3944888891933934798
+    second: LevelUp_18
+  - first:
+      213: 8771969188043082302
+    second: LevelUp_19
+  - first:
+      213: 8426568264937443410
+    second: LevelUp_20
+  - first:
+      213: -6370200420063400926
+    second: LevelUp_21
+  - first:
+      213: -8472783632171040497
+    second: LevelUp_22
+  - first:
+      213: -2530586211314709838
+    second: LevelUp_23
+  - first:
+      213: -4653424553729182861
+    second: LevelUp_24
+  - first:
+      213: 6939670081077750220
+    second: LevelUp_25
+  - first:
+      213: -8809948576448219321
+    second: LevelUp_26
+  - first:
+      213: 1749981924608144465
+    second: LevelUp_27
+  - first:
+      213: -4065569632359655862
+    second: LevelUp_28
+  - first:
+      213: -1915702574331442963
+    second: LevelUp_29
+  - first:
+      213: 6577150711398298442
+    second: LevelUp_30
+  - first:
+      213: -5767931884972505292
+    second: LevelUp_31
+  - first:
+      213: 7678503769596677226
+    second: LevelUp_32
+  - first:
+      213: 4812989963331264324
+    second: LevelUp_33
+  - first:
+      213: -2286771981804998208
+    second: LevelUp_34
+  - first:
+      213: -4728682086483018590
+    second: LevelUp_35
+  - first:
+      213: 1481773556236236394
+    second: LevelUp_36
+  - first:
+      213: -3676879543866360287
+    second: LevelUp_37
+  - first:
+      213: 4365723918930243515
+    second: LevelUp_38
+  - first:
+      213: 4502566900635683163
+    second: LevelUp_39
+  - first:
+      213: 9203687111810295232
+    second: LevelUp_40
+  - first:
+      213: -5049780525155696844
+    second: LevelUp_41
+  - first:
+      213: -3939689180549041356
+    second: LevelUp_42
+  - first:
+      213: 2228090942438539927
+    second: LevelUp_43
+  - first:
+      213: -2033274114771943925
+    second: LevelUp_44
+  - first:
+      213: 8008441078555250887
+    second: LevelUp_45
+  - first:
+      213: 3635536817942898190
+    second: LevelUp_46
+  - first:
+      213: 6451737994868190661
+    second: LevelUp_47
+  - first:
+      213: -911410784109547238
+    second: LevelUp_48
+  - first:
+      213: -6343140599994345061
+    second: LevelUp_49
+  - first:
+      213: -518588388816988866
+    second: LevelUp_50
+  - first:
+      213: 3408942420938793822
+    second: LevelUp_51
+  - first:
+      213: -4624272858614400453
+    second: LevelUp_52
+  - first:
+      213: -8418548387586294838
+    second: LevelUp_53
+  - first:
+      213: -3992716074313405895
+    second: LevelUp_54
+  - first:
+      213: 202287739544174979
+    second: LevelUp_55
+  - first:
+      213: 6900445245397122547
+    second: LevelUp_56
+  - first:
+      213: 954235550033920370
+    second: LevelUp_57
+  - first:
+      213: -5404714283638777371
+    second: LevelUp_58
+  - first:
+      213: 8533447655937425597
+    second: LevelUp_59
+  - first:
+      213: 6984844204630954451
+    second: LevelUp_60
+  - first:
+      213: -2456439737948098655
+    second: LevelUp_61
+  - first:
+      213: 8791810903408476339
+    second: LevelUp_62
+  - first:
+      213: -5538202910061258596
+    second: LevelUp_63
+  - first:
+      213: -3746649281549157096
+    second: LevelUp_64
+  - first:
+      213: -6047316560445549977
+    second: LevelUp_65
+  - first:
+      213: 2693271865544007284
+    second: LevelUp_66
+  - first:
+      213: 5419507686460943623
+    second: LevelUp_67
+  - first:
+      213: 5653536737822339619
+    second: LevelUp_68
+  - first:
+      213: 201323108327265377
+    second: LevelUp_69
+  - first:
+      213: -3943253027896920327
+    second: LevelUp_70
+  - first:
+      213: -8840456125243484415
+    second: LevelUp_71
+  - first:
+      213: 4463063534243666088
+    second: LevelUp_72
+  - first:
+      213: 2697748302415049242
+    second: LevelUp_73
+  - first:
+      213: -5478682936825050683
+    second: LevelUp_74
+  - first:
+      213: -160344967116174006
+    second: LevelUp_75
+  - first:
+      213: -7160464844790638027
+    second: LevelUp_76
+  - first:
+      213: 8410237015043910874
+    second: LevelUp_77
+  - first:
+      213: 5418447141196982190
+    second: LevelUp_78
+  - first:
+      213: 6297045290350176925
+    second: LevelUp_79
+  - first:
+      213: -6045209427614201497
+    second: LevelUp_80
+  - first:
+      213: 2578204784380223460
+    second: LevelUp_81
+  - first:
+      213: -8099012730855625249
+    second: LevelUp_82
+  - first:
+      213: 772673296247953749
+    second: LevelUp_83
+  - first:
+      213: 4832207065617748365
+    second: LevelUp_84
+  - first:
+      213: 2403272579406939591
+    second: LevelUp_85
+  - first:
+      213: -1662490984350073696
+    second: LevelUp_86
+  - first:
+      213: 6280793698892534343
+    second: LevelUp_87
+  - first:
+      213: -3036480866209541099
+    second: LevelUp_88
+  - first:
+      213: 1267520972906645132
+    second: LevelUp_89
+  - first:
+      213: -6414416252272499426
+    second: LevelUp_90
+  - first:
+      213: 7961753669335162915
+    second: LevelUp_91
+  - first:
+      213: 6956239055951787935
+    second: LevelUp_92
+  - first:
+      213: 6027290565084671160
+    second: LevelUp_93
+  - first:
+      213: 3033691364047366855
+    second: LevelUp_94
+  - first:
+      213: -1581182637882750653
+    second: LevelUp_95
+  - first:
+      213: 864465586802829794
+    second: LevelUp_96
+  - first:
+      213: 2522086544514695806
+    second: LevelUp_97
+  - first:
+      213: -7149421922558045184
+    second: LevelUp_98
+  - first:
+      213: 8517234672498956716
+    second: LevelUp_99
+  - first:
+      213: -5607915951222938659
+    second: LevelUp_100
+  - first:
+      213: -1392613171530317177
+    second: LevelUp_101
+  - first:
+      213: 7727306340274018945
+    second: LevelUp_102
+  - first:
+      213: 3923525278766149956
+    second: LevelUp_103
+  - first:
+      213: 9011636792290824251
+    second: LevelUp_104
+  - first:
+      213: 3394495400782736679
+    second: LevelUp_105
+  - first:
+      213: -305892525076170485
+    second: LevelUp_106
+  - first:
+      213: -3800896129174364204
+    second: LevelUp_107
+  - first:
+      213: -2927443379154449794
+    second: LevelUp_108
+  - first:
+      213: 6183883385101025126
+    second: LevelUp_109
+  - first:
+      213: 8348188099176875330
+    second: LevelUp_110
+  - first:
+      213: 8119029503620874161
+    second: LevelUp_111
+  - first:
+      213: 15634223209699486
+    second: LevelUp_112
+  - first:
+      213: -1219461168588426294
+    second: LevelUp_113
+  - first:
+      213: -3828030783793039024
+    second: LevelUp_114
+  - first:
+      213: -870528552990131929
+    second: LevelUp_115
+  - first:
+      213: -8330382168217989173
+    second: LevelUp_116
+  - first:
+      213: -7124592055257741776
+    second: LevelUp_117
+  - first:
+      213: 7922326008441784812
+    second: LevelUp_118
+  - first:
+      213: 2106888614137450611
+    second: LevelUp_119
+  - first:
+      213: 1583984874780862501
+    second: LevelUp_120
+  - first:
+      213: -2537367991064917567
+    second: LevelUp_121
+  - first:
+      213: -3664489743974215878
+    second: LevelUp_122
+  - first:
+      213: 6459443251778857266
+    second: LevelUp_123
+  - first:
+      213: 6525022217689660427
+    second: LevelUp_124
+  - first:
+      213: -650656052406074697
+    second: LevelUp_125
+  - first:
+      213: -8514367940624048965
+    second: LevelUp_126
+  - first:
+      213: 8037325557668410863
+    second: LevelUp_127
+  - first:
+      213: -8585171899205510198
+    second: LevelUp_128
+  - first:
+      213: 4351075769649819876
+    second: LevelUp_129
+  - first:
+      213: -7348673973317142779
+    second: LevelUp_130
+  - first:
+      213: 8976273478228102657
+    second: LevelUp_131
+  - first:
+      213: -3585920872997670327
+    second: LevelUp_132
+  - first:
+      213: -5481086272539698042
+    second: LevelUp_133
+  - first:
+      213: 3362235546359085716
+    second: LevelUp_134
+  - first:
+      213: -5875752052353305585
+    second: LevelUp_135
+  - first:
+      213: -2473426023771587684
+    second: LevelUp_136
+  - first:
+      213: -7145056663847737985
+    second: LevelUp_137
+  - first:
+      213: -4993447020373824984
+    second: LevelUp_138
+  - first:
+      213: -6784761713849860464
+    second: LevelUp_139
+  - first:
+      213: 2581748266495522289
+    second: LevelUp_140
+  - first:
+      213: -3095629710672982894
+    second: LevelUp_141
+  - first:
+      213: 8155039696202551562
+    second: LevelUp_142
+  - first:
+      213: 4771909173280260701
+    second: LevelUp_143
+  - first:
+      213: -6158846453077443763
+    second: LevelUp_144
+  - first:
+      213: -3032681941587476634
+    second: LevelUp_145
+  - first:
+      213: 8373560949021907827
+    second: LevelUp_146
+  - first:
+      213: -6332623829179673292
+    second: LevelUp_147
+  - first:
+      213: -3395632408117902142
+    second: LevelUp_148
+  - first:
+      213: 4319089342619653089
+    second: LevelUp_149
+  - first:
+      213: 2904068410888711386
+    second: LevelUp_150
+  - first:
+      213: 3852691189794110223
+    second: LevelUp_151
+  - first:
+      213: -4886177405007477962
+    second: LevelUp_152
+  - first:
+      213: 3877582198488214278
+    second: LevelUp_153
+  - first:
+      213: 458125644254565021
+    second: LevelUp_154
+  - first:
+      213: 3711413283158357119
+    second: LevelUp_155
+  - first:
+      213: -4851967988796829055
+    second: LevelUp_156
+  - first:
+      213: -2929033620543998629
+    second: LevelUp_157
+  - first:
+      213: -4553816576246378952
+    second: LevelUp_158
+  - first:
+      213: 1043336972871517009
+    second: LevelUp_159
+  - first:
+      213: 3670078056669359795
+    second: LevelUp_160
+  - first:
+      213: 1313695662457175449
+    second: LevelUp_161
+  - first:
+      213: -4259792784823524049
+    second: LevelUp_162
+  - first:
+      213: 4214313747833194302
+    second: LevelUp_163
+  - first:
+      213: -9055609570673904419
+    second: LevelUp_164
+  - first:
+      213: 4655477083908211051
+    second: LevelUp_165
+  - first:
+      213: 8068106622732722750
+    second: LevelUp_166
+  - first:
+      213: -1860796964619310802
+    second: LevelUp_167
+  - first:
+      213: -211576016042899038
+    second: LevelUp_168
+  - first:
+      213: 8423291557578441949
+    second: LevelUp_169
+  - first:
+      213: 6596153130576393854
+    second: LevelUp_170
+  - first:
+      213: -5884074985330525751
+    second: LevelUp_171
+  - first:
+      213: 6621766658961827821
+    second: LevelUp_172
+  - first:
+      213: -1712933111826301604
+    second: LevelUp_173
+  - first:
+      213: 6517558487842487382
+    second: LevelUp_174
+  - first:
+      213: -4695553225022725624
+    second: LevelUp_175
+  - first:
+      213: 676306851926365148
+    second: LevelUp_176
+  - first:
+      213: 2191027666169566276
+    second: LevelUp_177
+  - first:
+      213: 4640939789795365728
+    second: LevelUp_178
+  - first:
+      213: -7134012400007763975
+    second: LevelUp_179
+  - first:
+      213: 413234094665393731
+    second: LevelUp_180
+  - first:
+      213: 8236035494654659005
+    second: LevelUp_181
+  - first:
+      213: 5219463358075434322
+    second: LevelUp_182
+  - first:
+      213: -438160561543188325
+    second: LevelUp_183
+  - first:
+      213: -3277675217084117635
+    second: LevelUp_184
+  - first:
+      213: 1655838715159117631
+    second: LevelUp_185
+  - first:
+      213: -6385730772928209691
+    second: LevelUp_186
+  - first:
+      213: 3855713159527952637
+    second: LevelUp_187
+  - first:
+      213: -3137313461570125863
+    second: LevelUp_188
+  - first:
+      213: 7767290009227847857
+    second: LevelUp_189
+  - first:
+      213: 8673082970938633184
+    second: LevelUp_190
+  - first:
+      213: -2264503184613993425
+    second: LevelUp_191
+  - first:
+      213: 3094440088531757093
+    second: LevelUp_192
+  - first:
+      213: 5231856046079182728
+    second: LevelUp_193
+  - first:
+      213: -8883194605370524171
+    second: LevelUp_194
+  - first:
+      213: 3136310115264454586
+    second: LevelUp_195
+  - first:
+      213: 5531141880937857173
+    second: LevelUp_196
+  - first:
+      213: -1103003889394105560
+    second: LevelUp_197
+  - first:
+      213: 4153617899455420559
+    second: LevelUp_198
+  - first:
+      213: -5947877354367287091
+    second: LevelUp_199
+  - first:
+      213: -4182192196415512429
+    second: LevelUp_200
+  - first:
+      213: -3584117215569892063
+    second: LevelUp_201
+  - first:
+      213: 403859190568116071
+    second: LevelUp_202
+  - first:
+      213: 830963244769880111
+    second: LevelUp_203
+  - first:
+      213: -5048336865977756999
+    second: LevelUp_204
+  - first:
+      213: -5504086951566565199
+    second: LevelUp_205
+  - first:
+      213: -3118006942941954967
+    second: LevelUp_206
+  - first:
+      213: -4650339196791820293
+    second: LevelUp_207
+  - first:
+      213: -2221797163080180182
+    second: LevelUp_208
+  - first:
+      213: -8282682782640700815
+    second: LevelUp_209
+  - first:
+      213: 6399060739403051695
+    second: LevelUp_210
+  - first:
+      213: 4877714262422985482
+    second: LevelUp_211
+  - first:
+      213: 5596219497869613445
+    second: LevelUp_212
+  - first:
+      213: -9094151001818832786
+    second: LevelUp_213
+  - first:
+      213: -1743611718734399724
+    second: LevelUp_214
+  - first:
+      213: -3048628838864755975
+    second: LevelUp_215
+  - first:
+      213: 4985810403143654333
+    second: LevelUp_216
+  - first:
+      213: -8310762224249374740
+    second: LevelUp_217
+  - first:
+      213: 2119313212594961744
+    second: LevelUp_218
+  - first:
+      213: 8445963756852317177
+    second: LevelUp_219
+  - first:
+      213: 2084217487510779608
+    second: LevelUp_220
+  - first:
+      213: 1801939597903542509
+    second: LevelUp_221
+  - first:
+      213: -2340348272345554636
+    second: LevelUp_222
+  - first:
+      213: -3749881479849427273
+    second: LevelUp_223
+  - first:
+      213: 6409967018735944157
+    second: LevelUp_224
+  - first:
+      213: 3348373656985570612
+    second: LevelUp_225
+  - first:
+      213: 425437542676376784
+    second: LevelUp_226
+  - first:
+      213: -4236158630163856059
+    second: LevelUp_227
+  - first:
+      213: 2710951123310062426
+    second: LevelUp_228
+  - first:
+      213: 840969990970548205
+    second: LevelUp_229
+  - first:
+      213: 547707298692645835
+    second: LevelUp_230
+  - first:
+      213: -7463195667844493237
+    second: LevelUp_231
+  - first:
+      213: 4854239565141107505
+    second: LevelUp_232
+  - first:
+      213: 8226901972291790735
+    second: LevelUp_233
+  - first:
+      213: 1182382858895627347
+    second: LevelUp_234
+  - first:
+      213: 872033638383038396
+    second: LevelUp_235
+  - first:
+      213: 6555514131931454446
+    second: LevelUp_236
+  - first:
+      213: 2322914134808521815
+    second: LevelUp_237
+  - first:
+      213: 8937747831245470463
+    second: LevelUp_238
+  - first:
+      213: -8528138152204157664
+    second: LevelUp_239
+  - first:
+      213: -5194944279539671088
+    second: LevelUp_240
+  - first:
+      213: 3226867246458504235
+    second: LevelUp_241
+  - first:
+      213: 6509701880371940470
+    second: LevelUp_242
+  - first:
+      213: -7165750206379498893
+    second: LevelUp_243
+  - first:
+      213: -5014241281413947528
+    second: LevelUp_244
+  - first:
+      213: 2358196522599819354
+    second: LevelUp_245
+  - first:
+      213: 3918258446153563804
+    second: LevelUp_246
+  - first:
+      213: 8570407188981931432
+    second: LevelUp_247
+  - first:
+      213: 128534183524473037
+    second: LevelUp_248
+  - first:
+      213: -770222970900366188
+    second: LevelUp_249
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LevelUp_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fbe4562875e13ef0800000000000000
+      internalID: -130070610015097871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_1
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 576
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b89224bbd46672f0800000000000000
+      internalID: -975481374496352078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_2
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 576
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa245639e0de43660800000000000000
+      internalID: 7364771937515815594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_3
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 576
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d7682968d2d39810800000000000000
+      internalID: 1770990905405761494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 480
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b668f8a75fe78e0800000000000000
+      internalID: -1693646503101961379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_5
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 480
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e1c7acb40e26d10800000000000000
+      internalID: 2117501390941855375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_6
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 480
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd3730cc1816e92f0800000000000000
+      internalID: -964226060109253665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_7
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 480
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 673d329e2e90c7280800000000000000
+      internalID: -9044343081488100490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5e6d5158b1ffb00800000000000000
+      internalID: 864439911889429947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_9
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 384
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ca92090bce6e740800000000000000
+      internalID: 5181088664413383818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_10
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d48d48ac526f620800000000000000
+      internalID: 2807472969454472569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_11
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 384
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3aa3e84b137a7b20800000000000000
+      internalID: 3132943051813792315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 288
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173a8af5d27a98080800000000000000
+      internalID: -9184626151725161615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_13
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 288
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91687f104c3d80600800000000000000
+      internalID: 434830202841302553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_14
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 288
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e176b7e26ce9cc0800000000000000
+      internalID: -3702303940710818253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_15
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 288
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42bacafc4802af00800000000000000
+      internalID: 1126471983514169930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f48be6af2a9c320800000000000000
+      internalID: 2578771458129416074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_17
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 192
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7728bc94078cb70800000000000000
+      internalID: 8919502524256516023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_18
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec44b1adb8f0fb630800000000000000
+      internalID: 3944888891933934798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_19
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 192
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3acaf9208b4cb970800000000000000
+      internalID: 8771969188043082302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 96
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2501d2be03f21f470800000000000000
+      internalID: 8426568264937443410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_21
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 96
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22ca31ef7708897a0800000000000000
+      internalID: -6370200420063400926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_22
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 96
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0183b16d20aa6a80800000000000000
+      internalID: -8472783632171040497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_23
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 96
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bac5199f3d81ecd0800000000000000
+      internalID: -2530586211314709838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37334e5f507bb6fb0800000000000000
+      internalID: -4653424553729182861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_25
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 0
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc9ab09bb29ae4060800000000000000
+      internalID: 6939670081077750220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LevelUp_26
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 96
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74778536276ccb580800000000000000
+      internalID: -8809948576448219321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8aaee6312c907d44493a8261241d45d8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":96.0,"y":96.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      LevelUp_0: -130070610015097871
+      LevelUp_1: -975481374496352078
+      LevelUp_10: 2807472969454472569
+      LevelUp_11: 3132943051813792315
+      LevelUp_12: -9184626151725161615
+      LevelUp_13: 434830202841302553
+      LevelUp_14: -3702303940710818253
+      LevelUp_15: 1126471983514169930
+      LevelUp_16: 2578771458129416074
+      LevelUp_17: 8919502524256516023
+      LevelUp_18: 3944888891933934798
+      LevelUp_19: 8771969188043082302
+      LevelUp_2: 7364771937515815594
+      LevelUp_20: 8426568264937443410
+      LevelUp_21: -6370200420063400926
+      LevelUp_22: -8472783632171040497
+      LevelUp_23: -2530586211314709838
+      LevelUp_24: -4653424553729182861
+      LevelUp_25: 6939670081077750220
+      LevelUp_26: -8809948576448219321
+      LevelUp_3: 1770990905405761494
+      LevelUp_4: -1693646503101961379
+      LevelUp_5: 2117501390941855375
+      LevelUp_6: -964226060109253665
+      LevelUp_7: -9044343081488100490
+      LevelUp_8: 864439911889429947
+      LevelUp_9: 5181088664413383818
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
