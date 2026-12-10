@@ -11,12 +11,16 @@ public class GameData : MonoBehaviour
     public double clickUpgradeLevel;        // current level for upgrades, increases cost per level
     public double orbUpgradeLevel;
     public double iceSpellUpgradeLevel;
+    public int playerLevel = 1;
+    public double currentEXP;
+    public int skillPoints;
 
     [Header("Stats")]
     public int totalUpgradesPurchased;
     public double totalPotionsMade;
     public double totalCauldronTaps;
     public double totalTimesOverheated;
+    public double totalSkillPointsSpent;
 
     public GameData()
     {
@@ -28,5 +32,9 @@ public class GameData : MonoBehaviour
         orbUpgradeLevel = 0;
         iceSpellUpgradeLevel = 0;
         totalTimesOverheated = 0;
+        playerLevel = 1;
+        currentEXP = 0;
+        skillPoints = 0;
+        totalSkillPointsSpent = 0;
     }
 }

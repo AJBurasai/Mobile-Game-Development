@@ -8,6 +8,7 @@ public class SaveManager : MonoBehaviour
 
     public ClickerController clickerController;
     public UpgradesManager upgradesManager;
+    public LevelManager levelManager;
     public float autoSaveInterval = 15f;        // seconds between automatic saves
 
     private bool loaded = false;                // stops player saving default values over a real save before loading finishes
@@ -65,6 +66,10 @@ public class SaveManager : MonoBehaviour
         data.totalTimesOverheated = clickerController.gameData.totalTimesOverheated;
         data.iceSpellUpgradeLevel = clickerController.gameData.iceSpellUpgradeLevel;
         data.heat = clickerController.heatManager.heat;
+        data.playerLevel = clickerController.gameData.playerLevel;
+        data.currentEXP = clickerController.gameData.currentEXP;
+        data.skillPoints = clickerController.gameData.skillPoints;
+        data.totalSkillPointsSpent = clickerController.gameData.totalSkillPointsSpent;
 
         return data;
     }
@@ -80,9 +85,14 @@ public class SaveManager : MonoBehaviour
         clickerController.gameData.totalTimesOverheated = data.totalTimesOverheated;
         clickerController.heatManager.heat = data.heat;
         clickerController.gameData.iceSpellUpgradeLevel = data.iceSpellUpgradeLevel;
+        clickerController.gameData.playerLevel = data.playerLevel;
+        clickerController.gameData.currentEXP = data.currentEXP;
+        clickerController.gameData.skillPoints = data.skillPoints;
+        clickerController.gameData.totalSkillPointsSpent = data.totalSkillPointsSpent;
 
         upgradesManager.UpdateUpgradeUI();
         clickerController.UpdateUI();
+        levelManager.RefreshUI();
     }
 
     public void Save()

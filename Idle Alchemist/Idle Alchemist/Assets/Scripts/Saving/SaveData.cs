@@ -18,4 +18,8 @@ public class SaveData
     public double iceSpellUpgradeLevel;
     public double totalTimesOverheated;
     public float heat;
+    public int playerLevel = 1;
+    public double currentEXP;
+    public int skillPoints;
+    public double totalSkillPointsSpent;
 }

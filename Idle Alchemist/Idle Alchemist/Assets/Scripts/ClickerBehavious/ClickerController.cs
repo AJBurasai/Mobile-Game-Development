@@ -11,6 +11,7 @@ public class ClickerController : MonoBehaviour
     public HeatManager heatManager;
     public GameObject potionIcon;
     public Camera mainCamera;
+    public LevelManager levelManager;
 
     public TextMeshProUGUI potionsText;
     public TextMeshProUGUI potionsPerSecText;
@@ -48,6 +49,7 @@ public class ClickerController : MonoBehaviour
             gameData.totalCauldronTaps++;
             gameData.totalPotionsMade += strength;
             heatManager.AddHeat();
+            levelManager.AddEXP();
         }
     }
 

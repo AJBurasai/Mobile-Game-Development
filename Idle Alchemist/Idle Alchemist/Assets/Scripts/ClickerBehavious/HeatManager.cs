@@ -12,7 +12,7 @@ public class HeatManager : MonoBehaviour
     [Header("Heat")]
     public float heatPerTap = 0.03f;            // heat added per tap (heat runs 0 to 1)
     public float decayPerSecond = 0.05f;        // heat lost per second on its own
-    public float overheatThreshold = 0.75f;      // penalty starts at or above this percent 
+    public float overheatThreshold = 0.75f;     // penalty starts at or above this percent 
     public float goodTempThreshold = 0.25f;
     public float coolantReduction = 0.5f;       // heat removed by one coolant
 
@@ -33,7 +33,6 @@ public class HeatManager : MonoBehaviour
     public TextMeshProUGUI perSecondText;
 
     private bool wasOverheated;
-    private bool wasGoodTemp;
 
     public float heat;
     public bool isOverheated => heat >= overheatThreshold;
@@ -49,19 +48,13 @@ public class HeatManager : MonoBehaviour
             clickerController.gameData.potions = System.Math.Max(0, clickerController.gameData.potions - loss);
         }
 
-        if (isOverheated && !wasOverheated)     // haptics and stats counter only fires once 
+        if (isOverheated && !wasOverheated)     // haptics and stats counter only fire once when overheating starts
         {
             Haptics.Impact(Haptics.Style.Heavy);
             clickerController.gameData.totalTimesOverheated++;
         }
 
-        if (isGoodTemp && !wasGoodTemp)
-        {
-            Haptics.Impact(Haptics.Style.Light);
-        }
-
         wasOverheated = isOverheated;
-        wasGoodTemp = isGoodTemp;
         RefreshMeter();         // refresh ui
     }
 
@@ -70,13 +63,12 @@ public class HeatManager : MonoBehaviour
         heat = Mathf.Min(1f, heat + heatPerTap);
     }
 
-    public void UseCoolant() 
+    public void UseCoolant()
     {
-        if (heat <= 0f) return;              
+        if (heat <= 0f) return;
         if (!upgradesManager.UseIceSpell()) return; // can't afford it, so nothing happens
 
         heat = Mathf.Max(0f, heat - coolantReduction);
-        Haptics.Impact(Haptics.Style.Light);
         RefreshMeter();
     }
 
@@ -84,6 +76,7 @@ public class HeatManager : MonoBehaviour
     {
         RefreshMeter();
     }
+
     void RefreshMeter()
     {
         heatSlider.value = heat;
@@ -101,6 +94,7 @@ public class HeatManager : MonoBehaviour
             perSecondText.color = isGoodTemp ? Color.green : Color.white;
         }
         else perSecondText.color = Color.white;
-            overheatedText.SetActive(isOverheated);
+
+        overheatedText.SetActive(isOverheated);
     }
 }
