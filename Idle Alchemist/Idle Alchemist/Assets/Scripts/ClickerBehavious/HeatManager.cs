@@ -46,11 +46,11 @@ public class HeatManager : MonoBehaviour
         {
             double loss = clickerController.gameData.potions * potionDecayPerSecond * Time.deltaTime;
             clickerController.gameData.potions = System.Math.Max(0, clickerController.gameData.potions - loss);
+            Haptics.Impact(Haptics.Style.Heavy);
         }
 
         if (isOverheated && !wasOverheated)     // haptics and stats counter only fire once when overheating starts
         {
-            Haptics.Impact(Haptics.Style.Heavy);
             clickerController.gameData.totalTimesOverheated++;
         }
 

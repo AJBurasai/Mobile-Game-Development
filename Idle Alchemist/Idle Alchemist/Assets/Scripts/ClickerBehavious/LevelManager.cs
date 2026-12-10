@@ -8,7 +8,7 @@ public class LevelManager : MonoBehaviour
 
     public ClickerController clickerController;
 
-    [Header("XP")]
+    [Header("EXP")]
     public double expPerTap = 1;
     public double baseEXPToLevel = 100;       // EXP needed to go from level 1 to 2
     public double expCostMult = 1.3;         
