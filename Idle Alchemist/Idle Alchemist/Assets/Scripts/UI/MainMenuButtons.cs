@@ -12,6 +12,7 @@ public class MainMenuButtons : MonoBehaviour
     public TextMeshProUGUI statsText;
     public GameData gameData;
     public GameObject statsPanel;
+    public GameObject TempMarkers;      // temporary fix to visual bug
 
     private GameObject currentPanel;    // panel that is currently open, null = all panels closed
 
@@ -37,9 +38,10 @@ public class MainMenuButtons : MonoBehaviour
         currentPanel = panel;
         panel.SetActive(true);
         clickerButton.SetActive(false);
+        TempMarkers.SetActive(false);       // temp bug fix
         Time.timeScale = 0f;
         Haptics.Impact(Haptics.Style.Medium);    // vibration on panel open
-
+        
     }
 
     public void CloseCurrentPanel()     // close panel, resume game
@@ -49,6 +51,7 @@ public class MainMenuButtons : MonoBehaviour
         currentPanel.SetActive(false);
         currentPanel = null;
         clickerButton.SetActive(true);
+        TempMarkers.SetActive(true);
         Time.timeScale = 1f;
         Haptics.Impact(Haptics.Style.Rigid);     // vibration on panel close
     }
