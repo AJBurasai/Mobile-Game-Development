@@ -9,12 +9,15 @@ public class ClickerController : MonoBehaviour
     public UpgradesManager upgradesManager;
     public GameData gameData;
     public HeatManager heatManager;
+    public GameObject potionIcon;
+    public Camera mainCamera;
 
     public TextMeshProUGUI potionsText;
     public TextMeshProUGUI potionsPerSecText;
 
     private float tickTimer = 0f;       // accumulates real time between auto-generation ticks
     private float heatThreshold = 0.95f; // if heat level gets to this value, prevent clicking to gain potions
+    private float edgeMargin = 0.3f;
 
     public void Update()        // update ui on every frame
     {
@@ -68,5 +71,16 @@ public class ClickerController : MonoBehaviour
     {
         potionsText.text = Mathf.FloorToInt((float)gameData.potions) + " potions";
         potionsPerSecText.text = PotionsPerSecond() + " potions/sec";
+    }
+
+    public void Spawn()     // spawn potion effect at random pos on button click
+    {
+        float x = Random.Range(edgeMargin, 1f - edgeMargin);
+        float y = Random.Range(edgeMargin, 1f - edgeMargin);
+
+        Vector3 worldPos = mainCamera.ViewportToWorldPoint(new Vector3(x, y, 0f));
+        worldPos.z = 0f;
+
+        Instantiate(potionIcon, worldPos, Quaternion.identity);
     }
 }
